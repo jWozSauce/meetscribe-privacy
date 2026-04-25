@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MeetScribe AI - Request Data Deletion</title>
+<style>
+  :root {
+    --bg: #16213e;
+    --card: #1e2a47;
+    --text: #e6e8ef;
+    --muted: #9aa3b8;
+    --accent: #a78bfa;
+    --border: #2a3557;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  .container {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 48px 24px 80px;
+  }
+  header {
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 24px;
+    margin-bottom: 32px;
+  }
+  h1 {
+    font-size: 32px;
+    margin: 0 0 8px;
+    color: var(--text);
+  }
+  .subtitle {
+    color: var(--muted);
+    font-size: 14px;
+  }
+  h2 {
+    font-size: 20px;
+    margin-top: 36px;
+    margin-bottom: 12px;
+    color: var(--accent);
+  }
+  h3 {
+    font-size: 16px;
+    margin-top: 24px;
+    margin-bottom: 8px;
+    color: var(--text);
+  }
+  p, li {
+    font-size: 15px;
+    color: var(--text);
+  }
+  ul, ol {
+    padding-left: 22px;
+  }
+  li {
+    margin-bottom: 6px;
+  }
+  a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  a:hover {
+    text-decoration: underline;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-top: 24px;
+  }
+  .email-cta {
+    background: var(--card);
+    border: 1px solid var(--accent);
+    border-radius: 12px;
+    padding: 24px;
+    margin: 24px 0;
+    text-align: center;
+  }
+  .email-cta a {
+    font-size: 18px;
+    font-weight: 600;
+  }
+  footer {
+    margin-top: 56px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 13px;
+    text-align: center;
+  }
+  code {
+    background: rgba(167, 139, 250, 0.12);
+    color: var(--accent);
+    padding: 1px 6px;
+    border-radius: 4px;
+    font-size: 13px;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<header>
+  <h1>Request Data Deletion</h1>
+  <p class="subtitle">MeetScribe AI &middot; KainZow</p>
+</header>
+
+<p>
+  This page describes how you can request deletion of any data associated with your use of
+  the <strong>MeetScribe AI</strong> Android application, published by <strong>KainZow</strong>.
+</p>
+
+<h2>How to Request Deletion</h2>
+
+<p>You have two ways to delete data associated with MeetScribe AI:</p>
+
+<h3>Option 1: Delete Data Directly Inside the App</h3>
+<ol>
+  <li>Open the MeetScribe AI app on your Android device.</li>
+  <li>Tap the <strong>History</strong> screen to view all of your saved transcripts.</li>
+  <li>Long-press any transcript and select <strong>Delete</strong> to permanently remove it.</li>
+  <li>To remove all locally-stored data at once, go to your device <strong>Settings &rarr; Apps &rarr; MeetScribe AI &rarr; Storage &rarr; Clear data</strong>, or simply uninstall the app.</li>
+</ol>
+
+<h3>Option 2: Email a Deletion Request</h3>
+<p>
+  If you would like us to delete data on our backend (your daily AI-interaction usage counter),
+  email us using the address below and include the device identifier shown in the App's Settings screen.
+</p>
+
+<div class="email-cta">
+  <p style="margin:0 0 8px;">Send your deletion request to:</p>
+  <a href="mailto:kainzowdev@gmail.com?subject=MeetScribe%20AI%20Data%20Deletion%20Request">kainzowdev@gmail.com</a>
+  <p style="margin:12px 0 0; color: var(--muted); font-size: 13px;">We respond to deletion requests within 30 days.</p>
+</div>
+
+<h2>What Data Is Deleted</h2>
+
+<p>When you request deletion (or delete data via the in-app options above), the following will be removed:</p>
+
+<ul>
+  <li><strong>All transcripts</strong> stored on your device.</li>
+  <li><strong>All transcript history</strong> &mdash; titles, timestamps, speaker labels, and summaries.</li>
+  <li><strong>Your daily AI-interaction usage counter</strong> stored on our backend (Firebase Firestore), if you email us with your device identifier.</li>
+  <li><strong>App preferences and settings</strong> stored locally on your device.</li>
+</ul>
+
+<h2>What Data Is Kept</h2>
+
+<p>The following may be retained:</p>
+
+<ul>
+  <li><strong>AdMob advertising data</strong> &mdash; managed by Google AdMob according to <a href="https://policies.google.com/technologies/ads">Google's advertising policies</a>. To manage advertising preferences, go to your device <strong>Settings &rarr; Google &rarr; Ads</strong>.</li>
+  <li><strong>Anonymous, aggregated analytics</strong> with no personal identifiers, retained indefinitely for app-improvement purposes.</li>
+</ul>
+
+<h2>Data We Never Collect</h2>
+
+<p>
+  MeetScribe AI processes raw audio entirely on your device. We never upload or store audio
+  recordings on our servers. Transcript text is only sent to our backend at the moment you
+  invoke an AI feature (Summary, Questions, Follow-ups, Sound Smart) and is processed
+  ephemerally &mdash; we do not retain the transcript text after generating the response.
+</p>
+
+<h2>More Information</h2>
+
+<p>
+  For full details on what data MeetScribe AI collects and how it is used,
+  see our <a href="./">Privacy Policy</a>.
+</p>
+
+<footer>
+  &copy; 2026 KainZow &middot; MeetScribe AI &middot;
+  <a href="mailto:kainzowdev@gmail.com">kainzowdev@gmail.com</a>
+</footer>
+
+</div>
+</body>
+</html>
