@@ -162,13 +162,23 @@
   <li><strong>Anonymous, aggregated analytics</strong> with no personal identifiers, retained indefinitely for app-improvement purposes.</li>
 </ul>
 
-<h2>Data We Never Collect</h2>
+<h2>How We Handle Audio</h2>
 
 <p>
-  MeetScribe AI processes raw audio entirely on your device. We never upload or store audio
-  recordings on our servers. Transcript text is only sent to our backend at the moment you
-  invoke an AI feature (Summary, Questions, Follow-ups, Sound Smart) and is processed
-  ephemerally &mdash; we do not retain the transcript text after generating the response.
+  In the <strong>free tier</strong>, MeetScribe AI processes raw audio entirely on your device
+  using Android's on-device speech recognition. Raw audio never leaves your device and is
+  never uploaded to our servers.
+</p>
+<p>
+  In the optional <strong>Premium tier</strong>, audio is streamed in real time to Deepgram, Inc.
+  for higher-accuracy transcription. Audio is processed ephemerally, is not retained by Deepgram
+  after the transcript is returned, and is never stored on our own servers. You can stop sending
+  audio to Deepgram at any time by disabling Premium transcription or canceling your subscription.
+</p>
+<p>
+  Transcript text is only sent to our backend at the moment you invoke an AI feature
+  (Summary, Questions, Follow-ups, Sound Smart) and is processed ephemerally &mdash;
+  we do not retain transcript text after generating the response.
 </p>
 
 <h2>More Information</h2>

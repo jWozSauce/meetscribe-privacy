@@ -98,7 +98,7 @@
 
 <header>
   <h1>Privacy Policy</h1>
-  <div class="subtitle">MeetScribe AI &middot; Effective Date: April 4, 2026</div>
+  <div class="subtitle">MeetScribe AI &middot; Effective Date: April 25, 2026</div>
 </header>
 
 <p>
@@ -112,8 +112,8 @@
   <strong>Quick summary:</strong>
   <ul>
     <li>Audio is recorded only while you are actively transcribing.</li>
-    <li>Transcription runs on your device using Android's built-in speech recognition.</li>
-    <li>Raw audio never leaves your device.</li>
+    <li><strong>Free tier:</strong> Transcription runs on your device using Android's built-in speech recognition. Raw audio never leaves your device.</li>
+    <li><strong>Premium tier (optional):</strong> Audio is streamed to Deepgram in real time for higher-accuracy transcription. Audio is processed ephemerally and is not retained by Deepgram or by us.</li>
     <li>Transcript text is only sent to our servers when you explicitly request an AI action (Summary, Questions, Follow-ups, etc.).</li>
     <li>We use Google AdMob to show ads in the free tier.</li>
   </ul>
@@ -124,11 +124,27 @@
 <h3>1.1 Audio Recordings</h3>
 <p>
   When you tap the Transcribe button, the App records audio from your device's
-  microphone. Audio is processed in real time by Android's on-device speech
-  recognition system (<code>SpeechRecognizer</code>) and converted to text. The raw
-  audio data is <strong>not stored by the App</strong>, is not uploaded to our servers, and is
-  discarded as soon as it has been transcribed.
+  microphone. The destination of that audio depends on which transcription tier you use:
 </p>
+<ul>
+  <li>
+    <strong>Free tier (default):</strong> Audio is processed in real time by
+    Android's on-device speech recognition system (<code>SpeechRecognizer</code>)
+    and converted to text on your device. The raw audio data is
+    <strong>not uploaded to our servers</strong> and is discarded as soon as it has been
+    transcribed.
+  </li>
+  <li>
+    <strong>Premium tier (optional, opt-in):</strong> If you have an active
+    Premium subscription and have enabled Premium transcription, audio is
+    streamed in real time to <strong>Deepgram, Inc.</strong> for higher-accuracy
+    speech-to-text processing. Audio is transmitted over an encrypted (HTTPS)
+    connection, is <strong>processed ephemerally</strong>, and is not retained by Deepgram or
+    by us after the transcript text is returned to your device. We do not store
+    raw audio on our servers at any time. See
+    <a href="https://deepgram.com/privacy" target="_blank" rel="noopener">Deepgram's Privacy Policy</a>.
+  </li>
+</ul>
 
 <h3>1.2 Transcripts</h3>
 <p>
@@ -176,7 +192,8 @@
 
 <h2>2. How We Use Information</h2>
 <ul>
-  <li><strong>To provide transcription:</strong> Recorded audio is processed into text on your device.</li>
+  <li><strong>To provide free-tier transcription:</strong> Recorded audio is processed into text on your device using Android's on-device speech recognition.</li>
+  <li><strong>To provide premium-tier transcription:</strong> If you have opted into Premium transcription, audio is streamed to Deepgram for real-time speech-to-text and is processed ephemerally.</li>
   <li><strong>To provide AI features:</strong> When you request an AI action, transcript text is sent to our backend and OpenAI's API to generate the response.</li>
   <li><strong>To enforce usage limits:</strong> We track the number of AI interactions used per device per day in the free tier.</li>
   <li><strong>To display ads (free tier):</strong> Google AdMob uses data to serve and measure ads.</li>
@@ -206,6 +223,12 @@
     Per OpenAI's API data usage policy, API inputs are not used to train models by default.
   </li>
   <li>
+    <strong>Deepgram, Inc.</strong> &mdash; provides real-time speech-to-text
+    for the optional Premium transcription tier. Audio is streamed only when
+    Premium transcription is active and is processed ephemerally. Subject to
+    <a href="https://deepgram.com/privacy" target="_blank" rel="noopener">Deepgram's Privacy Policy</a>.
+  </li>
+  <li>
     <strong>Google AdMob</strong> &mdash; displays advertisements in the free
     tier. Subject to
     <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.
@@ -223,6 +246,12 @@
   processed in-memory and is not persisted after the response is returned.
   Daily AI interaction counters (anonymous device ID + count) are retained for
   up to 90 days for abuse prevention.
+</p>
+<p>
+  <strong>On Deepgram's servers (Premium tier only):</strong> Audio streamed to
+  Deepgram for Premium transcription is processed ephemerally. Per Deepgram's
+  current default behavior for streaming speech-to-text, audio is not retained
+  after a transcript is returned. We never store raw audio on our own servers.
 </p>
 
 <h2>5. Permissions We Request</h2>
