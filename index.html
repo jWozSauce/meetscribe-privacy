@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MeetScribe AI - Privacy Policy</title>
+<style>
+  :root {
+    --bg: #16213e;
+    --card: #1e2a47;
+    --text: #e6e8ef;
+    --muted: #9aa3b8;
+    --accent: #a78bfa;
+    --border: #2a3557;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  .container {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 48px 24px 80px;
+  }
+  header {
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 24px;
+    margin-bottom: 32px;
+  }
+  h1 {
+    font-size: 32px;
+    margin: 0 0 8px;
+    color: var(--text);
+  }
+  .subtitle {
+    color: var(--muted);
+    font-size: 14px;
+  }
+  h2 {
+    font-size: 20px;
+    margin-top: 36px;
+    margin-bottom: 12px;
+    color: var(--accent);
+  }
+  h3 {
+    font-size: 16px;
+    margin-top: 24px;
+    margin-bottom: 8px;
+    color: var(--text);
+  }
+  p, li {
+    font-size: 15px;
+    color: var(--text);
+  }
+  ul {
+    padding-left: 22px;
+  }
+  li {
+    margin-bottom: 6px;
+  }
+  a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  a:hover {
+    text-decoration: underline;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-top: 24px;
+  }
+  footer {
+    margin-top: 56px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 13px;
+    text-align: center;
+  }
+  code {
+    background: rgba(167, 139, 250, 0.12);
+    color: var(--accent);
+    padding: 1px 6px;
+    border-radius: 4px;
+    font-size: 13px;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<header>
+  <h1>Privacy Policy</h1>
+  <div class="subtitle">MeetScribe AI &middot; Effective Date: April 4, 2026</div>
+</header>
+
+<p>
+  This Privacy Policy describes how <strong>KainZow</strong> ("we", "us", or "our")
+  collects, uses, and protects your information when you use the MeetScribe AI
+  mobile application (the "App"). We take your privacy seriously and designed
+  MeetScribe AI to minimize the data we collect and retain.
+</p>
+
+<div class="card">
+  <strong>Quick summary:</strong>
+  <ul>
+    <li>Audio is recorded only while you are actively transcribing.</li>
+    <li>Transcription runs on your device using Android's built-in speech recognition.</li>
+    <li>Raw audio never leaves your device.</li>
+    <li>Transcript text is only sent to our servers when you explicitly request an AI action (Summary, Questions, Follow-ups, etc.).</li>
+    <li>We use Google AdMob to show ads in the free tier.</li>
+  </ul>
+</div>
+
+<h2>1. Information We Collect</h2>
+
+<h3>1.1 Audio Recordings</h3>
+<p>
+  When you tap the Transcribe button, the App records audio from your device's
+  microphone. Audio is processed in real time by Android's on-device speech
+  recognition system (<code>SpeechRecognizer</code>) and converted to text. The raw
+  audio data is <strong>not stored by the App</strong>, is not uploaded to our servers, and is
+  discarded as soon as it has been transcribed.
+</p>
+
+<h3>1.2 Transcripts</h3>
+<p>
+  Transcript text is stored locally on your device so you can view, search,
+  export, and share it. Transcripts are saved under the App's private storage
+  directory and are not accessible to other apps.
+</p>
+<p>
+  Transcript text is only sent off-device when you explicitly invoke an
+  AI-powered feature (for example: "Summarize", "Questions", "Follow-ups",
+  "Sound Smart"). In that case the transcript (or a relevant portion of it) is
+  sent over HTTPS to our backend, which forwards it to OpenAI's API to generate
+  the requested response. We do not retain transcripts on our servers after the
+  response has been returned to your device.
+</p>
+
+<h3>1.3 AI Interaction Usage Data</h3>
+<p>
+  To enforce the free tier's daily AI interaction limit, we record a per-device
+  counter of how many AI interactions have been used that day. This counter is
+  stored in our database (Google Firestore) and is keyed by an anonymous device
+  identifier. It does not contain transcript content, audio, or personally
+  identifying information.
+</p>
+
+<h3>1.4 Advertising Data (Free Tier)</h3>
+<p>
+  The free tier of the App displays advertisements provided by Google AdMob.
+  AdMob may collect and process certain information in accordance with
+  <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">
+    Google's Privacy Policy
+  </a>, including device identifiers, advertising ID, coarse location, IP
+  address, and interaction with ads. You can limit ad personalization through
+  your device settings (Settings &rarr; Google &rarr; Ads).
+</p>
+
+<h3>1.5 Information We Do NOT Collect</h3>
+<ul>
+  <li>We do not collect your name, email address, phone number, or postal address through the App.</li>
+  <li>We do not require you to create an account.</li>
+  <li>We do not collect contacts, calendar, photos, or files.</li>
+  <li>We do not sell your data to third parties.</li>
+  <li>We do not use your transcripts to train AI models.</li>
+</ul>
+
+<h2>2. How We Use Information</h2>
+<ul>
+  <li><strong>To provide transcription:</strong> Recorded audio is processed into text on your device.</li>
+  <li><strong>To provide AI features:</strong> When you request an AI action, transcript text is sent to our backend and OpenAI's API to generate the response.</li>
+  <li><strong>To enforce usage limits:</strong> We track the number of AI interactions used per device per day in the free tier.</li>
+  <li><strong>To display ads (free tier):</strong> Google AdMob uses data to serve and measure ads.</li>
+  <li><strong>To improve the app:</strong> We may use aggregated, non-identifying information to understand usage patterns and fix bugs.</li>
+</ul>
+
+<h2>3. Third-Party Services</h2>
+<p>
+  MeetScribe AI uses the following third-party services:
+</p>
+<ul>
+  <li>
+    <strong>Google Play Services &amp; Android SpeechRecognizer</strong> &mdash;
+    on-device speech-to-text. Subject to
+    <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.
+  </li>
+  <li>
+    <strong>Google Firebase Cloud Functions &amp; Firestore</strong> &mdash;
+    serverless backend that proxies AI requests and tracks usage counts.
+    Subject to
+    <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase's Privacy and Security</a>.
+  </li>
+  <li>
+    <strong>OpenAI API</strong> &mdash; generates AI responses (summaries,
+    questions, follow-ups) from transcript text you submit. Subject to
+    <a href="https://openai.com/policies/privacy-policy" target="_blank" rel="noopener">OpenAI's Privacy Policy</a>.
+    Per OpenAI's API data usage policy, API inputs are not used to train models by default.
+  </li>
+  <li>
+    <strong>Google AdMob</strong> &mdash; displays advertisements in the free
+    tier. Subject to
+    <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.
+  </li>
+</ul>
+
+<h2>4. Data Storage and Retention</h2>
+<p>
+  <strong>On your device:</strong> Transcripts are stored in the App's private
+  storage until you delete them or uninstall the App. You can delete individual
+  transcripts from the History screen at any time.
+</p>
+<p>
+  <strong>On our servers:</strong> Transcript content sent for AI analysis is
+  processed in-memory and is not persisted after the response is returned.
+  Daily AI interaction counters (anonymous device ID + count) are retained for
+  up to 90 days for abuse prevention.
+</p>
+
+<h2>5. Permissions We Request</h2>
+<ul>
+  <li><strong>Microphone</strong> (<code>RECORD_AUDIO</code>) &mdash; required to record audio for transcription. Only active while you are recording.</li>
+  <li><strong>Notifications</strong> (<code>POST_NOTIFICATIONS</code>) &mdash; required on Android 13+ to show the foreground service notification while recording.</li>
+  <li><strong>Foreground service (microphone)</strong> &mdash; keeps the recording running reliably when the screen is off.</li>
+  <li><strong>Bluetooth connect</strong> (<code>BLUETOOTH_CONNECT</code>) &mdash; optional, used to route audio from a connected Bluetooth headset.</li>
+  <li><strong>Internet</strong> &mdash; required to send AI requests and to load ads.</li>
+</ul>
+
+<h2>6. Children's Privacy</h2>
+<p>
+  MeetScribe AI is not directed to children under 13, and we do not knowingly
+  collect personal information from children under 13. If you believe a child
+  under 13 has used the App, please contact us and we will delete any
+  information we may have collected.
+</p>
+
+<h2>7. Your Rights</h2>
+<p>
+  Because we do not collect personally identifying information or maintain user
+  accounts, most data on your device is directly under your control. You can:
+</p>
+<ul>
+  <li>Delete transcripts from the History screen.</li>
+  <li>Revoke microphone permission from your device Settings.</li>
+  <li>Uninstall the App to remove all locally stored data.</li>
+  <li>Opt out of personalized ads through Google's Ad Settings.</li>
+  <li>Request deletion of your daily usage counter by contacting us with your device identifier.</li>
+</ul>
+<p>
+  If you are in the EU/EEA, UK, or California, you have additional rights under
+  applicable laws (GDPR, UK GDPR, CCPA) including the right to access, correct,
+  or delete data we hold about you. Contact us to exercise these rights.
+</p>
+
+<h2>8. Security</h2>
+<p>
+  All network traffic between the App and our backend is encrypted over HTTPS.
+  Our backend is hosted on Google Cloud Platform and inherits Google's
+  infrastructure security. No method of transmission or storage is 100% secure,
+  and we cannot guarantee absolute security.
+</p>
+
+<h2>9. Changes to This Policy</h2>
+<p>
+  We may update this Privacy Policy from time to time. Material changes will be
+  announced in the App or on this page with an updated effective date. Your
+  continued use of the App after changes take effect constitutes acceptance of
+  the revised policy.
+</p>
+
+<h2>10. Contact Us</h2>
+<p>
+  If you have questions about this Privacy Policy or your data, please contact:
+</p>
+<p>
+  <strong>KainZow</strong><br>
+  Email: <a href="mailto:kainzowdev@gmail.com">kainzowdev@gmail.com</a>
+</p>
+
+<footer>
+  &copy; 2026 KainZow &middot; MeetScribe AI &middot;
+  <a href="mailto:kainzowdev@gmail.com">kainzowdev@gmail.com</a>
+</footer>
+
+</div>
+</body>
+</html>
